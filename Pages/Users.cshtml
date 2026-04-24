@@ -1,0 +1,212 @@
+﻿@page
+@model RestautAppFinal.Pages.UsersModel
+@using System.Text.Json
+
+@{
+    ViewData["Title"] = "Gestion des Utilisateurs";
+}
+
+<h2>Gestion des Utilisateurs</h2>
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+}
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger">
+        @Html.ValidationSummary()
+    </div>
+}
+
+<!-- Formulaire d'ajout -->
+<h3>Ajouter un Nouvel Utilisateur</h3>
+<form method="post" asp-page-handler="Create">
+    <div class="form-group mb-2">
+        <label asp-for="NewUser.Username"></label>
+        <input asp-for="NewUser.Username" id="Create_Username" class="form-control" />
+        <span asp-validation-for="NewUser.Username" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="NewUser.Email"></label>
+        <input asp-for="NewUser.Email" id="Create_Email" class="form-control" />
+        <span asp-validation-for="NewUser.Email" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="NewUser.Password"></label>
+        <input asp-for="NewUser.Password" id="Create_Password" class="form-control" type="password" />
+        <span asp-validation-for="NewUser.Password" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="NewUser.Role"></label>
+        <select asp-for="NewUser.Role" id="Create_Role" class="form-control">
+            <option value="Client">Client</option>
+            <option value="Manager">Manager</option>
+            <option value="Admin">Admin</option>
+        </select>
+        <span asp-validation-for="NewUser.Role" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-2">
+        <label asp-for="NewUser.PhoneNum"></label>
+        <input asp-for="NewUser.PhoneNum" id="Create_PhoneNum" class="form-control" />
+        <span asp-validation-for="NewUser.PhoneNum" class="text-danger"></span>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="NewUser.IsEmployee" id="Create_IsEmployee" type="checkbox" class="form-check-input" />
+        <label asp-for="NewUser.IsEmployee" class="form-check-label"></label>
+    </div>
+
+    <button type="submit" class="btn btn-success">Ajouter</button>
+</form>
+
+<hr />
+
+<!-- Liste des utilisateurs -->
+<h3>Liste des Utilisateurs</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Rôle</th>
+            <th>Employé</th>
+            <th>Téléphone</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model.Users)
+        {
+            var jsUser = new
+            {
+                id = user.Id,
+                username = user.Username ?? "",
+                email = user.Email ?? "",
+                role = user.Role ?? "Client",
+                isEmployee = user.IsEmployee,
+                phoneNum = user.PhoneNum ?? ""
+            };
+
+            <tr>
+                <td>@user.Id</td>
+                <td>@user.Username</td>
+                <td>@user.Email</td>
+                <td>@user.Role</td>
+                <td>@(user.IsEmployee ? "Oui" : "Non")</td>
+                <td>@(user.PhoneNum ?? "N/A")</td>
+                <td>
+                    <button type="button"
+                            class="btn btn-sm btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#editModal"
+                            onclick='fillEditForm(@Html.Raw(JsonSerializer.Serialize(jsUser)))'>
+                        Éditer
+                    </button>
+
+                    <form method="post" asp-page-handler="Delete" style="display:inline;"
+                          onsubmit="return confirm('Êtes-vous sûr de vouloir supprimer cet utilisateur ?');">
+                        <input type="hidden" name="id" value="@user.Id" />
+                        <button type="submit" class="btn btn-sm btn-danger">Supprimer</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="editModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="editModalLabel">Éditer l'Utilisateur</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <form method="post" asp-page-handler="Update">
+                <div class="modal-body">
+
+                    <input type="hidden" asp-for="CurrentId" id="Edit_CurrentId" />
+
+                    <div class="mb-3">
+                        <label asp-for="NewUser.Username" class="form-label"></label>
+                        <input asp-for="NewUser.Username" id="Edit_Username" class="form-control" required />
+                        <span asp-validation-for="NewUser.Username" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="NewUser.Email" class="form-label"></label>
+                        <input asp-for="NewUser.Email" id="Edit_Email" class="form-control" required />
+                        <span asp-validation-for="NewUser.Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="NewUser.Password" class="form-label"></label>
+                        <input asp-for="NewUser.Password"
+                               id="Edit_Password"
+                               class="form-control"
+                               type="password"
+                               placeholder="Laisser vide pour ne pas modifier" 
+                               data-val="false" />
+                        <span asp-validation-for="NewUser.Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="NewUser.Role" class="form-label"></label>
+                        <select asp-for="NewUser.Role" id="Edit_Role" class="form-control">
+                            <option value="Client">Client</option>
+                            <option value="Manager">Manager</option>
+                            <option value="Admin">Admin</option>
+                        </select>
+                        <span asp-validation-for="NewUser.Role" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="NewUser.PhoneNum" class="form-label"></label>
+                        <input asp-for="NewUser.PhoneNum" id="Edit_PhoneNum" class="form-control" />
+                        <span asp-validation-for="NewUser.PhoneNum" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input asp-for="NewUser.IsEmployee" id="Edit_IsEmployee" type="checkbox" class="form-check-input" />
+                        <label asp-for="NewUser.IsEmployee" class="form-check-label"></label>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="submit" class="btn btn-primary">Enregistrer</button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function fillEditForm(u) {
+            // u = { id, username, email, role, isEmployee, phoneNum }
+
+            document.getElementById('Edit_CurrentId').value = u.id;
+            document.getElementById('Edit_Username').value = u.username ?? '';
+            document.getElementById('Edit_Email').value = u.email ?? '';
+            document.getElementById('Edit_Role').value = u.role ?? 'Client';
+            document.getElementById('Edit_PhoneNum').value = u.phoneNum ?? '';
+            document.getElementById('Edit_IsEmployee').checked = !!u.isEmployee;
+
+            // password = vide volontairement
+            document.getElementById('Edit_Password').value = '';
+        }
+    </script>
+}

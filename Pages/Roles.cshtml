@@ -1,0 +1,76 @@
+﻿@page
+@model RestautAppFinal.Pages.RolesModel
+@{
+    ViewData["Title"] = "Gestion des rôles";
+}
+
+<div class="container py-4">
+    <h2 class="mb-3">Gestion des rôles</h2>
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">
+            @foreach (var err in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <div>@err.ErrorMessage</div>
+            }
+        </div>
+    }
+
+    <!-- CREATE -->
+    <div class="card mb-4">
+        <div class="card-header">Ajouter un rôle</div>
+        <div class="card-body">
+            <form method="post" asp-page-handler="Create" class="row g-2">
+                <div class="col-md-6">
+                    <label class="form-label">Nom</label>
+                    <input class="form-control" asp-for="NewRole.Name" />
+                    <span class="text-danger" asp-validation-for="NewRole.Name"></span>
+                </div>
+                <div class="col-md-6 d-flex align-items-end">
+                    <button class="btn btn-primary" type="submit">Ajouter</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- LIST -->
+    <div class="card">
+        <div class="card-header">Liste des rôles</div>
+        <div class="card-body p-0">
+            <table class="table table-striped mb-0">
+                <thead>
+                    <tr>
+                        <th style="width:55%;">Nom</th>
+                        <th style="width:45%;">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var r in Model.Roles)
+                    {
+                        <tr>
+                            <td>
+                                <!-- UPDATE (renommer) -->
+                                <form method="post" asp-page-handler="Update" asp-route-currentName="@r.Name" class="d-flex gap-2">
+                                    <input class="form-control" name="NewRole.Name" value="@r.Name" />
+                                    <button class="btn btn-warning" type="submit">Modifier</button>
+                                </form>
+                            </td>
+                            <td>
+                                <!-- DELETE -->
+                                <form method="post" asp-page-handler="Delete" asp-route-name="@r.Name"
+                                      onsubmit="return confirm('Supprimer le rôle @r.Name ?');">
+                                    <button class="btn btn-danger" type="submit">Supprimer</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

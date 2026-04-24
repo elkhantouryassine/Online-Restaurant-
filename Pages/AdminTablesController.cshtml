@@ -1,0 +1,54 @@
+﻿@page
+@model RestautAppFinal.Pages.AdminTablesController
+
+<h2>Gestion des Tables</h2>
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-danger">@Model.ErrorMessage</div>
+}
+
+<form method="post" asp-page-handler="Create">
+    <h4>Ajouter une Nouvelle Table</h4>
+    <div class="form-group">
+        <label>Numéro de table </label>
+        <input type="text" asp-for="NewTable.TableNum" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Ajouter</button>
+</form>
+
+<hr />
+
+<h4>Liste des Tables</h4>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Numéro</th>
+            <th>Disponibilitée</th>
+            <th>Disponible</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var table in Model.Tables)
+        {
+            <tr>
+                <td>@table.TableNum</td>
+                <td>@(table.IsAvailable ? "Disponible" : "Non Disponible")</td>
+                <td>
+                    <form method="post" asp-page-handler="SetAvailability" style="display:inline;">
+                        <input type="hidden" name="tableNum" value="@table.TableNum" />
+                        <input type="hidden" name="isAvailable" value="@(table.IsAvailable ? "false" : "true")" />
+                        <button type="submit" class="btn btn-sm @(table.IsAvailable ? "btn-warning" : "btn-success")">
+                            @(table.IsAvailable ? "Indisponible" : "Disponible")
+                        </button>
+                    </form>
+                    <form method="post" asp-page-handler="Delete" style="display:inline;" onsubmit="return confirm('Voulez-vous vraiment supprimer cette table ?');">
+                        <input type="hidden" name="tableNum" value="@table.TableNum" />
+                        <button type="submit" class="btn btn-sm btn-danger">Supprimer</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

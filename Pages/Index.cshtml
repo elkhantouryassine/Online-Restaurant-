@@ -1,0 +1,944 @@
+﻿@page
+@model RestautAppFinal.Pages.IndexModel
+@using System.Text.Json
+@using System.Linq
+@{
+    ViewData["Title"] = "Accueil";
+}
+
+<style>
+    :root {
+        --primary: #d4af37;
+        --primary-dark: #b8941f;
+        --secondary: #2c3e50;
+        --accent: #e74c3c;
+        --success: #27ae60;
+        --warning: #f39c12;
+        --text-dark: #2c3e50;
+        --text-muted: #7f8c8d;
+        --bg-light: #f8f9fa;
+        --shadow: 0 2px 12px rgba(0,0,0,0.08);
+        --shadow-hover: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    body {
+        background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Hero Header */
+    .hero-header {
+        background: linear-gradient(135deg, var(--secondary) 0%, #34495e 100%);
+        color: white;
+        padding: 2rem;
+        border-radius: 20px;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow-hover);
+        position: relative;
+        overflow: hidden;
+    }
+
+        .hero-header::before {
+            content: '🍽️';
+            position: absolute;
+            font-size: 200px;
+            opacity: 0.08;
+            right: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+    .hero-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        margin-top: 0.5rem;
+    }
+
+    .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 1.5rem;
+    }
+
+    /* Quick Stats Cards */
+    .stats-card {
+        background: white;
+        border-radius: 16px;
+        padding: 1.5rem;
+        box-shadow: var(--shadow);
+        border: 2px solid transparent;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .stats-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--primary) 0%, var(--primary-dark) 100%);
+        }
+
+        .stats-card:hover {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-3px);
+        }
+
+    .stats-icon {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .stats-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--secondary);
+        margin-bottom: 0.5rem;
+    }
+
+    .stats-details {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+
+    .stats-number {
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    /* Section Headers */
+    .section-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--secondary);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0;
+    }
+
+    /* Dish Cards */
+    .dish-card {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        border: 2px solid transparent;
+    }
+
+        .dish-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-8px);
+            border-color: var(--primary);
+        }
+
+    .dish-image-container {
+        position: relative;
+        height: 200px;
+        overflow: hidden;
+        background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+    }
+
+    .dish-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+
+    .dish-card:hover .dish-image {
+        transform: scale(1.1);
+    }
+
+    .dish-badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: linear-gradient(135deg, var(--accent) 0%, #c0392b 100%);
+        color: white;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-weight: 700;
+        font-size: 0.85rem;
+        box-shadow: 0 4px 12px rgba(231, 76, 60, 0.4);
+        animation: pulse 2s infinite;
+    }
+
+    keyframes pulse {
+        0%, 100%
+
+    {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    }
+
+    .dish-no-image {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
+        color: #bbb;
+    }
+
+    .dish-body {
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .dish-name {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--secondary);
+        margin-bottom: 0.75rem;
+        line-height: 1.3;
+    }
+
+    .dish-description {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+        flex: 1;
+        min-height: 50px;
+    }
+
+    .dish-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0.75rem;
+    }
+
+    .dish-price {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    .dish-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    /* Buttons */
+    .btn-modern {
+        padding: 10px 20px;
+        border-radius: 10px;
+        font-weight: 600;
+        border: none;
+        transition: all 0.3s ease;
+        font-size: 0.95rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .btn-primary-modern {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+        color: white;
+        box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+    }
+
+        .btn-primary-modern:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+            color: white;
+        }
+
+    .btn-outline-modern {
+        background: transparent;
+        border: 2px solid var(--secondary);
+        color: var(--secondary);
+    }
+
+        .btn-outline-modern:hover {
+            background: var(--secondary);
+            color: white;
+        }
+
+    .btn-success-modern {
+        background: linear-gradient(135deg, var(--success) 0%, #229954 100%);
+        color: white;
+        box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+    }
+
+        .btn-success-modern:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+            color: white;
+        }
+
+    .btn-warning-modern {
+        background: linear-gradient(135deg, var(--warning) 0%, #e67e22 100%);
+        color: white;
+        box-shadow: 0 4px 12px rgba(243, 156, 18, 0.3);
+    }
+
+        .btn-warning-modern:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(243, 156, 18, 0.4);
+            color: white;
+        }
+
+    /* Modals */
+    .modal-content {
+        border-radius: 20px;
+        border: none;
+        overflow: hidden;
+    }
+
+    .modal-header {
+        background: linear-gradient(135deg, var(--secondary) 0%, #34495e 100%);
+        color: white;
+        padding: 1.5rem;
+        border: none;
+    }
+
+    .modal-title {
+        font-weight: 700;
+        font-size: 1.4rem;
+    }
+
+    .modal-header .btn-close {
+        filter: brightness(0) invert(1);
+    }
+
+    /* Tables in Modal */
+    .table-card {
+        background: white;
+        border: 2px solid #e0e0e0;
+        border-radius: 12px;
+        padding: 1rem;
+        transition: all 0.3s ease;
+    }
+
+        .table-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+            transform: translateY(-2px);
+        }
+
+    .table-number {
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: var(--secondary);
+    }
+
+    .badge-modern {
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+    }
+
+    .badge-success-modern {
+        background: linear-gradient(135deg, var(--success) 0%, #229954 100%);
+        color: white;
+    }
+
+    .badge-secondary-modern {
+        background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+        color: white;
+    }
+
+    .badge-warning-modern {
+        background: linear-gradient(135deg, var(--warning) 0%, #e67e22 100%);
+        color: white;
+    }
+
+    .badge-todo {
+        background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+    }
+
+    .badge-inprogress {
+        background: linear-gradient(135deg, var(--warning) 0%, #e67e22 100%);
+    }
+
+    .badge-done {
+        background: linear-gradient(135deg, var(--success) 0%, #229954 100%);
+    }
+
+    /* Nav Tabs */
+    .nav-tabs {
+        border: none;
+        gap: 8px;
+    }
+
+        .nav-tabs .nav-link {
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 10px 20px;
+            font-weight: 600;
+            color: var(--secondary);
+            transition: all 0.3s ease;
+        }
+
+            .nav-tabs .nav-link:hover {
+                border-color: var(--primary);
+                background: rgba(212, 175, 55, 0.1);
+            }
+
+            .nav-tabs .nav-link.active {
+                background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+                color: white;
+                border-color: var(--primary);
+            }
+
+    .alert-modern {
+        border: none;
+        border-radius: 12px;
+        padding: 1.25rem 1.5rem;
+        border-left: 4px solid;
+    }
+
+    .alert-info {
+        background: #e3f2fd;
+        border-left-color: #2196f3;
+        color: #1565c0;
+    }
+
+    .alert-warning {
+        background: #fff3cd;
+        border-left-color: var(--warning);
+        color: #856404;
+    }
+
+    .table-modern {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+        .table-modern thead {
+            background: linear-gradient(135deg, var(--secondary) 0%, #34495e 100%);
+            color: white;
+        }
+
+            .table-modern thead th {
+                padding: 1rem;
+                font-weight: 600;
+                border: none;
+            }
+
+        .table-modern tbody tr {
+            transition: all 0.2s ease;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+            .table-modern tbody tr:hover {
+                background: #f8f9fa;
+            }
+
+        .table-modern tbody td {
+            padding: 1rem;
+            vertical-align: middle;
+        }
+
+    media (max-width: 768px) {
+        .hero-title
+
+    {
+        font-size: 1.8rem;
+    }
+
+    .hero-actions {
+        width: 100%;
+    }
+
+        .hero-actions .btn {
+            flex: 1;
+        }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .dish-image-container {
+        height: 180px;
+    }
+
+    }
+</style>
+
+<div class="container-fluid">
+    <div class="row">
+        <aside class="col-12 col-md-3 col-lg-2 p-0">
+            <partial name="_Sidebar" />
+        </aside>
+
+        <main class="col-12 col-md-9 col-lg-10 py-4">
+
+            <div class="hero-header">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-3">
+                    <div>
+                        <h1 class="hero-title">🏠 Bienvenue</h1>
+                        <p class="hero-subtitle">Découvrez nos délicieux plats et réservez votre table</p>
+                    </div>
+
+                    @* <div class="hero-actions">
+                        <button type="button" class="btn btn-success-modern btn-modern"
+                                data-bs-toggle="modal" data-bs-target="#tablesClientModal">
+                            🪑 Réserver une table
+                        </button>
+
+                        @if (Model.IsAdmin)
+                        {
+                            <button type="button" class="btn btn-primary-modern btn-modern"
+                                    data-bs-toggle="modal" data-bs-target="#adminTasksModal">
+                                📋 Mes tâches
+                            </button>
+                        }
+                    </div> *@
+                </div>
+            </div>
+
+            @if (!string.IsNullOrWhiteSpace(Model.Toast))
+            {
+                <div class="alert alert-info alert-modern">
+                    <strong>ℹ️</strong> @Model.Toast
+                </div>
+            }
+
+            <div class="row g-3 mb-4">
+                <div class="col-12 col-md-6">
+                    <div class="stats-card">
+                        <div class="stats-icon">🪑</div>
+                        <div class="stats-title">Tables</div>
+                        <div class="stats-details">
+                            Disponibles: <span class="stats-number">@(Model.AvailableTables?.Count ?? 0)</span><br>
+                            Mes réservations: <span class="stats-number">@(Model.MyTables?.Count ?? 0)</span>
+                        </div>
+                        <button type="button" class="btn btn-success-modern btn-modern btn-sm mt-3"
+                                data-bs-toggle="modal" data-bs-target="#tablesClientModal">
+                            Gérer les tables
+                        </button>
+                    </div>
+                </div>
+
+                @{
+                    var role = User?.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value
+                    ?? User?.FindFirst("role")?.Value;
+
+                    var isAdmin = string.Equals(role, "Admin", StringComparison.OrdinalIgnoreCase);
+                }
+
+                @if (User?.Identity?.IsAuthenticated == true && isAdmin)
+                {
+                    var todoCount = (Model.MyAdminTasks ?? new()).Count(t => (t.State ?? "todo") == "todo");
+                    var inprogCount = (Model.MyAdminTasks ?? new()).Count(t => (t.State ?? "inprogress") == "inprogress");
+                    var doneCount = (Model.MyAdminTasks ?? new()).Count(t => (t.State ?? "done") == "done");
+
+                    <div class="col-12 col-md-6">
+                        <div class="stats-card">
+                            <div class="stats-icon">📋</div>
+                            <div class="stats-title">Mes Tâches</div>
+                            <div class="stats-details">
+                                Total: <span class="stats-number">@(Model.MyAdminTasks?.Count ?? 0)</span><br>
+                                À faire: <span class="stats-number">@todoCount</span> |
+                                En cours: <span class="stats-number">@inprogCount</span> |
+                                Terminées: <span class="stats-number">@doneCount</span>
+                            </div>
+                            <button type="button" class="btn btn-primary-modern btn-modern btn-sm mt-3"
+                                    data-bs-toggle="modal" data-bs-target="#adminTasksModal">
+                                Voir les tâches
+                            </button>
+                        </div>
+                    </div>
+                }
+
+            </div>
+
+            <div class="section-header">
+                <h2 class="section-title">🍽️ Notre Menu</h2>
+            </div>
+
+            <div class="row g-4 mb-4">
+                @foreach (var d in Model.Dishes ?? new())
+                {
+                    var img = Model.ToImageSrc(d.Image);
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <div class="dish-card">
+                            <div class="dish-image-container">
+                                <img class="dish-image"
+                                     src="@Url.Page("/Index", "DishImage", new { name = d.Name })"
+                                     alt="@d.Name"
+                                     loading="lazy"
+                                     onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=&quot;dish-no-image&quot;>🍽️</div>';" />
+
+
+                                @if (d.IsPromotion)
+                                {
+                                    <div class="dish-badge">🔥 PROMO</div>
+                                }
+                            </div>
+
+                            <div class="dish-body">
+                                <h3 class="dish-name">@d.Name</h3>
+
+                                <p class="dish-description">
+                                    @(string.IsNullOrWhiteSpace(d.Description) ? "Un délicieux plat de notre menu" : d.Description)
+                                </p>
+
+                                <div class="dish-footer">
+                                    <span class="dish-price">@d.Price.ToString("0.00") MAD</span>
+                                </div>
+
+                                <div class="dish-actions">
+                                    <form method="post" asp-page-handler="Order" class="m-0">
+                                        <input type="hidden" name="dishName" value="@d.Name" />
+                                        <button class="btn btn-primary-modern btn-modern w-100" type="submit">
+                                            🛎️ Commander
+                                        </button>
+                                    </form>
+
+                                    <form method="post" asp-page-handler="Order" class="m-0">
+                                        <input type="hidden" name="dishName" value="@d.Name" />
+                                        <input type="hidden" name="takeaway" value="true" />
+                                        <button class="btn btn-outline-modern btn-modern w-100" type="submit">
+                                            📦 À emporter
+                                        </button>
+                                    </form>
+                                </div>
+
+                                @if (User?.Identity?.IsAuthenticated != true)
+                                {
+                                    <small class="text-muted mt-2 d-block text-center" style="font-size: 0.8rem;">
+                                        * Connexion requise
+                                    </small>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+
+            <div class="modal fade" id="tablesClientModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">🪑 Gestion des Tables</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <div class="modal-body">
+                            <ul class="nav nav-tabs mb-3" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-available" type="button">
+                                        Disponibles (@(Model.AvailableTables?.Count ?? 0))
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-mine" type="button">
+                                        Mes réservations (@(Model.MyTables?.Count ?? 0))
+                                    </button>
+                                </li>
+                            </ul>
+
+                            <div class="tab-content">
+
+                                <div class="tab-pane fade show active" id="tab-available">
+                                    @if ((Model.AvailableTables?.Count ?? 0) == 0)
+                                    {
+                                        <div class="alert alert-warning alert-modern mb-0">
+                                            <strong>⚠️</strong> Aucune table disponible pour le moment.
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <div class="row g-3">
+                                            @foreach (var t in Model.AvailableTables.OrderBy(x => x.TableNum))
+                                            {
+                                                <div class="col-6 col-md-4">
+                                                    <div class="table-card">
+                                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                                            <span class="table-number">Table @t.TableNum</span>
+                                                            <span class="badge badge-success-modern">Libre</span>
+                                                        </div>
+
+                                                        <form method="post" asp-page-handler="ReserveTable" class="m-0">
+                                                            <input type="hidden" name="tableNum" value="@t.TableNum" />
+                                                            <button type="submit" class="btn btn-success-modern btn-modern w-100">
+                                                                Réserver
+                                                            </button>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </div>
+                                    }
+                                </div>
+
+                                <div class="tab-pane fade" id="tab-mine">
+                                    @if (User?.Identity?.IsAuthenticated != true)
+                                    {
+                                        <div class="alert alert-info alert-modern mb-0">
+                                            <strong>ℹ️</strong> Veuillez vous connecter pour voir vos réservations.
+                                        </div>
+                                    }
+                                    else if ((Model.MyTables?.Count ?? 0) == 0)
+                                    {
+                                        <div class="alert alert-info alert-modern mb-0">
+                                            <strong>ℹ️</strong> Vous n'avez aucune table réservée.
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <div class="table-responsive">
+                                            <table class="table table-modern align-middle">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Table</th>
+                                                        <th>Statut</th>
+                                                        <th class="text-end">Action</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    @foreach (var t in Model.MyTables.OrderBy(x => x.TableNum))
+                                                    {
+                                                        <tr>
+                                                            <td><strong>Table @t.TableNum</strong></td>
+                                                            <td><span class="badge badge-secondary-modern">Occupée</span></td>
+                                                            <td class="text-end">
+                                                                <form method="post" asp-page-handler="ReleaseTable" class="m-0 d-inline">
+                                                                    <input type="hidden" name="tableNum" value="@t.TableNum" />
+                                                                    <button type="submit" class="btn btn-warning-modern btn-modern btn-sm">
+                                                                        Libérer
+                                                                    </button>
+                                                                </form>
+                                                            </td>
+                                                        </tr>
+                                                    }
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    }
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @if (Model.IsAdmin)
+            {
+                <div class="modal fade" id="adminTasksModal" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+                        <div class="modal-content">
+
+                            <div class="modal-header">
+                                <h5 class="modal-title">📋 Mes Tâches (Admin)</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+
+                            <div class="modal-body">
+                                @if ((Model.MyAdminTasks?.Count ?? 0) == 0)
+                                {
+                                    <div class="alert alert-info alert-modern mb-0">
+                                        <strong>ℹ️</strong> Aucune tâche assignée.
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="table-responsive">
+                                        <table class="table table-modern align-middle">
+                                            <thead>
+                                                <tr>
+                                                    <th>Début</th>
+                                                    <th>Fin</th>
+                                                    <th>État</th>
+                                                    <th>Description</th>
+                                                    <th class="text-end">Action</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                @foreach (var t in Model.MyAdminTasks.OrderByDescending(x => x.StartDate))
+                                                {
+                                                    var jsObj = new
+                                                    {
+                                                        startDisplay = t.StartDate.ToString("yyyy-MM-ddTHH:mm"),
+                                                        startIso = t.StartDate.ToString("O"),
+                                                        endDisplay = t.EndDate?.ToString("yyyy-MM-ddTHH:mm"),
+                                                        desc = t.Description ?? "",
+                                                        state = t.State ?? "todo",
+                                                        userName = t.UserName ?? "",
+                                                        userId = t.UserId
+                                                    };
+
+                                                    <tr>
+                                                        <td>@t.StartDate.ToString("dd/MM/yyyy HH:mm")</td>
+                                                        <td>@(t.EndDate?.ToString("dd/MM/yyyy HH:mm") ?? "—")</td>
+                                                        <td>
+                                                            <span class="badge @(t.State == "done" ? "badge-done" : t.State == "inprogress" ? "badge-inprogress" : "badge-todo")">
+                                                                @(t.State == "todo" ? "À faire" : t.State == "inprogress" ? "En cours" : "Terminé")
+                                                            </span>
+                                                        </td>
+                                                        <td style="max-width:400px;">
+                                                            @(string.IsNullOrWhiteSpace(t.Description) ? "—" : t.Description)
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <button type="button"
+                                                                    class="btn btn-primary-modern btn-modern btn-sm"
+                                                                    onclick='openTaskDetails(@Html.Raw(JsonSerializer.Serialize(jsObj)))'>
+                                                                Détails
+                                                            </button>
+                                                        </td>
+                                                    </tr>
+                                                }
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                }
+                            </div>
+
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="taskDetailsModal" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title">📌 Détails de la Tâche</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+
+                            <form method="post" asp-page-handler="UpdateTaskState">
+                                <div class="modal-body">
+                                    <div class="alert alert-info alert-modern mb-3">
+                                        <strong>👤 Utilisateur:</strong> <span id="dt_userName"></span>
+                                    </div>
+
+                                    <input type="hidden" name="startDate" id="dt_startIso" />
+                                    <input type="hidden" name="userId" id="dt_userId" />
+
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold">📅 Date de début</label>
+                                            <input id="dt_start" class="form-control" type="datetime-local" readonly style="background: #f8f9fa;" />
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold">📅 Date de fin</label>
+                                            <input id="dt_end" class="form-control" type="datetime-local" readonly style="background: #f8f9fa;" />
+                                        </div>
+
+                                        <div class="col-md-12">
+                                            <label class="form-label fw-bold">📊 État de la tâche</label>
+                                            <select class="form-control" name="state" id="dt_stateSelect" required>
+                                                <option value="todo">À faire</option>
+                                                <option value="inprogress">En cours</option>
+                                                <option value="done">Terminé</option>
+                                            </select>
+                                            <small class="text-muted">Vous pouvez modifier l'état de la tâche</small>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <label class="form-label fw-bold">📝 Description</label>
+                                            <textarea id="dt_desc" class="form-control" rows="6" readonly style="background: #f8f9fa;"></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                                    <button type="submit" class="btn btn-primary-modern btn-modern">💾 Enregistrer</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            }
+
+        </main>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function safeModalShow(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            if (!window.bootstrap) return;
+            window.bootstrap.Modal.getOrCreateInstance(el).show();
+        }
+
+        function safeModalHide(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            if (!window.bootstrap) return;
+            const inst = window.bootstrap.Modal.getInstance(el);
+            if (inst) inst.hide();
+        }
+
+        function openTaskDetails(data) {
+            document.getElementById('dt_userName').textContent = data.userName || '';
+            document.getElementById('dt_start').value = data.startDisplay || '';
+            document.getElementById('dt_end').value = data.endDisplay || '';
+            document.getElementById('dt_desc').value = data.desc || '';
+
+            document.getElementById('dt_startIso').value = data.startIso || '';
+            document.getElementById('dt_userId').value = data.userId || '';
+
+            const sel = document.getElementById('dt_stateSelect');
+            sel.value = data.state || 'todo';
+
+            safeModalHide('adminTasksModal');
+            safeModalShow('taskDetailsModal');
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const openTables = @Model.OpenTablesModal.ToString().ToLower();
+            if (openTables) safeModalShow('tablesClientModal');
+
+            const openTasks = @Model.OpenTasksModal.ToString().ToLower();
+            if (openTasks) safeModalShow('adminTasksModal');
+        });
+    </script>
+
+}

@@ -1,0 +1,69 @@
+﻿@page
+@model RestautAppFinal.Pages.DishIngredientsModel
+@{
+    ViewData["Title"] = $"Ingrédients du Plat - {Model.DishName}";
+}
+
+<h2>Ingrédients du Plat : @Model.DishName</h2>
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+}
+
+<h3>Ajouter un Ingrédient</h3>
+<form method="post" asp-page-handler="AddIngredient" asp-route-dishName="@Model.DishName">
+    @Html.AntiForgeryToken()
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="NewDishProduct.ProductName"></label>
+        <select asp-for="NewDishProduct.ProductName" class="form-control"
+                asp-items="@(new SelectList(Model.AllProducts, "Name", "Name"))">
+            <option value="">-- Sélectionner un produit --</option>
+        </select>
+        <span asp-validation-for="NewDishProduct.ProductName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="NewDishProduct.QuantityUsed"></label>
+        <input asp-for="NewDishProduct.QuantityUsed" class="form-control" type="number" min="0" step="1" />
+        <span asp-validation-for="NewDishProduct.QuantityUsed" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Ajouter l'Ingrédient</button>
+</form>
+
+<hr />
+
+<h3>Liste des Ingrédients</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Produit</th>
+            <th>Quantité</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var ingredient in Model.Ingredients)
+        {
+            <tr>
+                <td>@ingredient.ProductName</td>
+                <td>@ingredient.QuantityUsed</td>
+                <td>
+                    <form method="post" asp-page-handler="RemoveIngredient"
+                          asp-route-dishName="@Model.DishName"
+                          asp-route-productName="@ingredient.ProductName"
+                          style="display:inline;"
+                          onsubmit="return confirm('Êtes-vous sûr de vouloir retirer cet ingrédient ?');">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-sm btn-danger">Retirer</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-page="./Dishes" class="btn btn-secondary">Retour à la liste des plats</a>

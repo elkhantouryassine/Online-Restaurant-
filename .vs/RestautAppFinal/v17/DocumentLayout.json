@@ -1,0 +1,1319 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\tableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\tableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\stockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\stockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\dishproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\dishproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\dishservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\dishservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\itableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\itableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\idishproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\idishproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\tasks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\tasks.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\tasks.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\dishproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\dishproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\dishes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\dishes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\tablesclientmodalvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\tablesclientmodalvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\_tablesclientmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\_tablesclientmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\admintablescontroller.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\admintablescontroller.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\dishes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\dishes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\shared\\_sidebar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\shared\\_sidebar.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\stocks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\stocks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\dishproducts.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\dishproducts.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\admintablescontroller.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\admintablescontroller.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\myorders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\myorders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\mytables.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\mytables.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\orderdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\orderdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\mytables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\mytables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\tablesclientactions.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\tablesclientactions.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\tablesclientactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\tablesclientactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\tabledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\tabledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\dtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\dtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\stocks.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\stocks.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\stockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\stockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\dishdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\dishdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\models\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:models\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\roles.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\roles.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceinterface\\idishservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceinterface\\idishservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\services\\serviceimpl\\smtpemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:services\\serviceimpl\\smtpemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\roles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\roles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\migrations\\20251219205508_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:migrations\\20251219205508_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|c:\\users\\lenovo\\source\\repos\\restautappfinal\\dtos\\auth\\authrequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}|RestautAppFinal.csproj|solutionrelative:dtos\\auth\\authrequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 148,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 252,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DishProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\DishProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\DishProductService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\DishProductService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\DishProductService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:53:28.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\EmailService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:53:18.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\AuthService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:55:34.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\StockService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\StockService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\StockService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\StockService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:56:33.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TableService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\TableService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\TableService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\TableService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\TableService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:15:25.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\UserService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\UserService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T00:32:18.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\TaskService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\TaskService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\TaskService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:57:39.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\TokenService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\TokenService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:52:22.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:45:11.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T03:26:02.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IAuthService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:08:41.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ITableService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\ITableService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\ITableService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\ITableService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\ITableService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T04:17:27.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IRoleService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IRoleService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IRoleService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:08:48.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IEmailService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:10:17.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T18:55:59.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:36:50.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\ITaskService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\ITaskService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:49:55.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T11:57:53.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAQCAAAAAAAAAAAAAC8CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T03:50:21.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DishService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\DishService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\DishService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\DishService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\DishService.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAcwLQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T19:19:09.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:01:00.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDishProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IDishProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IDishProductService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IDishProductService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IDishProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T08:08:45.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Tasks.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Tasks.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Tasks.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Tasks.cshtml.cs",
+              "RelativeToolTip": "Pages\\Tasks.cshtml.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAYwDgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T00:14:49.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\RoleService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\RoleService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\RoleService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:55:58.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DishProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\DishProducts.cshtml",
+              "RelativeDocumentMoniker": "Pages\\DishProducts.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\DishProducts.cshtml",
+              "RelativeToolTip": "Pages\\DishProducts.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:24:11.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\TaskDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\TaskDto.cs",
+              "RelativeToolTip": "DTOs\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T19:18:54.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Tasks.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Tasks.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Tasks.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Tasks.cshtml",
+              "RelativeToolTip": "Pages\\Tasks.cshtml",
+              "ViewState": "AgIAAMUBAAAAAAAAAAAAANoBAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T00:30:50.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "Models\\Task.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Task.cs",
+              "RelativeToolTip": "Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T00:28:00.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\ITokenService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:47:54.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Dishes.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Dishes.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Dishes.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Dishes.cshtml",
+              "RelativeToolTip": "Pages\\Dishes.cshtml",
+              "ViewState": "AgIAAH4BAAAAAAAAAAAAAGEBAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T21:46:04.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TablesClientModalVm.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\TablesClientModalVm.cs",
+              "RelativeDocumentMoniker": "Pages\\Shared\\TablesClientModalVm.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\TablesClientModalVm.cs",
+              "RelativeToolTip": "Pages\\Shared\\TablesClientModalVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T06:58:52.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_TablesClientModal.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_TablesClientModal.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_TablesClientModal.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_TablesClientModal.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_TablesClientModal.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:02:03.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_Sidebar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Sidebar.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Sidebar.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Sidebar.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Sidebar.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T21:37:11.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T21:16:23.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AdminTablesController.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\AdminTablesController.cshtml",
+              "RelativeDocumentMoniker": "Pages\\AdminTablesController.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\AdminTablesController.cshtml",
+              "RelativeToolTip": "Pages\\AdminTablesController.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T20:13:59.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Sidebar.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Sidebar.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Sidebar.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Sidebar.cshtml.cs",
+              "RelativeToolTip": "Pages\\Shared\\_Sidebar.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T07:24:00.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MyOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyOrders.cshtml",
+              "RelativeDocumentMoniker": "Pages\\MyOrders.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyOrders.cshtml",
+              "RelativeToolTip": "Pages\\MyOrders.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAHMBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T05:19:09.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Dishes.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Dishes.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Dishes.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Dishes.cshtml.cs",
+              "RelativeToolTip": "Pages\\Dishes.cshtml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAEkAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:50:58.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-04T21:16:29.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Register.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Register.cshtml",
+              "RelativeToolTip": "Pages\\Register.cshtml",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAAwGwBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T19:55:13.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Stocks.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Stocks.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Stocks.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Stocks.cshtml",
+              "RelativeToolTip": "Pages\\Stocks.cshtml",
+              "ViewState": "AgIAAP0BAAAAAAAAAAAAwB8CAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T15:58:08.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DishProducts.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\DishProducts.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\DishProducts.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\DishProducts.cshtml.cs",
+              "RelativeToolTip": "Pages\\DishProducts.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T18:24:13.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Logout.cshtml",
+              "RelativeToolTip": "Pages\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:42:53.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Logout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T07:42:57.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Users.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Users.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Users.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Users.cshtml.cs",
+              "RelativeToolTip": "Pages\\Users.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T18:30:06.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AdminTablesController.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\AdminTablesController.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\AdminTablesController.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\AdminTablesController.cshtml.cs",
+              "RelativeToolTip": "Pages\\AdminTablesController.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:14:02.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MyOrders.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyOrders.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\MyOrders.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyOrders.cshtml.cs",
+              "RelativeToolTip": "Pages\\MyOrders.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T07:31:53.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MyTables.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyTables.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\MyTables.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyTables.cshtml.cs",
+              "RelativeToolTip": "Pages\\MyTables.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:59:53.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Orders.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Orders.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Orders.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Orders.cshtml.cs",
+              "RelativeToolTip": "Pages\\Orders.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T18:01:42.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "Pages\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\OrderDetails.cshtml",
+              "RelativeToolTip": "Pages\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T05:25:16.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MyTables.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyTables.cshtml",
+              "RelativeDocumentMoniker": "Pages\\MyTables.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\MyTables.cshtml",
+              "RelativeToolTip": "Pages\\MyTables.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T05:59:21.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "OrderDetails.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\OrderDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\OrderDetails.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\OrderDetails.cshtml.cs",
+              "RelativeToolTip": "Pages\\OrderDetails.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:25:43.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "TablesClientActions.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\TablesClientActions.cshtml",
+              "RelativeDocumentMoniker": "Pages\\TablesClientActions.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\TablesClientActions.cshtml",
+              "RelativeToolTip": "Pages\\TablesClientActions.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:03:24.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TablesClientActions.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\TablesClientActions.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\TablesClientActions.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\TablesClientActions.cshtml.cs",
+              "RelativeToolTip": "Pages\\TablesClientActions.cshtml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T07:04:10.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:05:19.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TableDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\TableDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\TableDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\TableDto.cs",
+              "RelativeToolTip": "DTOs\\TableDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T21:00:50.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IOrderService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:17:07.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:06:22.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T05:05:59.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\OrderService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T04:01:05.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Orders.cshtml",
+              "RelativeToolTip": "Pages\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:01:37.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Users.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Users.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Users.cshtml",
+              "RelativeToolTip": "Pages\\Users.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAIcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T18:30:07.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:44:02.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IUserService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:14:55.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:41:41.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Stocks.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Stocks.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Stocks.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Stocks.cshtml.cs",
+              "RelativeToolTip": "Pages\\Stocks.cshtml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T18:02:14.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DtoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\DtoMapper.cs",
+              "RelativeDocumentMoniker": "DTOs\\DtoMapper.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\DtoMapper.cs",
+              "RelativeToolTip": "DTOs\\DtoMapper.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAWwCkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:42:43.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "DishDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\DishDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\DishDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\DishDto.cs",
+              "RelativeToolTip": "DTOs\\DishDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T19:18:42.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "StockDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\StockDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\StockDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\StockDto.cs",
+              "RelativeToolTip": "DTOs\\StockDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:39:17.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Roles.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Roles.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Roles.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Roles.cshtml.cs",
+              "RelativeToolTip": "Pages\\Roles.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T21:49:42.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Stock.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Stock.cs",
+              "RelativeDocumentMoniker": "Models\\Stock.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Stock.cs",
+              "RelativeToolTip": "Models\\Stock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T20:13:01.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IDishService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IDishService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceInterface\\IDishService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceInterface\\IDishService.cs",
+              "RelativeToolTip": "Services\\ServiceInterface\\IDishService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T19:54:06.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "SmtpEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\SmtpEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\ServiceImpl\\SmtpEmailService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Services\\ServiceImpl\\SmtpEmailService.cs",
+              "RelativeToolTip": "Services\\ServiceImpl\\SmtpEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:54:59.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Roles.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Roles.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Roles.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Roles.cshtml",
+              "RelativeToolTip": "Pages\\Roles.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-19T22:00:01.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Table.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "Models\\Table.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Models\\Table.cs",
+              "RelativeToolTip": "Models\\Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:44:05.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "20251219205508_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Migrations\\20251219205508_Initial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251219205508_Initial.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Migrations\\20251219205508_Initial.cs",
+              "RelativeToolTip": "Migrations\\20251219205508_Initial.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T20:55:25.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\Pages\\Register.cshtml.cs",
+              "RelativeToolTip": "Pages\\Register.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:55:02.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "AuthRequests.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\Auth\\AuthRequests.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\AuthRequests.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\RestautAppFinal\\DTOs\\Auth\\AuthRequests.cs",
+              "RelativeToolTip": "DTOs\\Auth\\AuthRequests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:41:00.021Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

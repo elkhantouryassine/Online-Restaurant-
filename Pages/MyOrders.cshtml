@@ -1,0 +1,372 @@
+﻿@page
+@model RestautAppFinal.Pages.MyOrdersModel
+@{
+    ViewData["Title"] = "Mes Commandes";
+}
+
+<style>
+    :root {
+        --primary: #d4af37;
+        --primary-dark: #b8941f;
+        --secondary: #2c3e50;
+        --accent: #e74c3c;
+        --success: #27ae60;
+        --text-dark: #2c3e50;
+        --text-muted: #6c757d;
+        --shadow: 0 2px 8px rgba(0,0,0,0.1);
+        --shadow-hover: 0 4px 16px rgba(0,0,0,0.15);
+    }
+
+    .page-header {
+        background: linear-gradient(135deg, var(--secondary) 0%, #34495e 100%);
+        color: white;
+        padding: 30px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        box-shadow: var(--shadow);
+    }
+
+        .page-header h2 {
+            margin: 0;
+            font-size: 2rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .page-header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+
+    .orders-container {
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: var(--shadow);
+        margin-bottom: 20px;
+    }
+
+    .alert-modern {
+        border: none;
+        border-radius: 12px;
+        padding: 25px;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        font-size: 1.1rem;
+    }
+
+    .alert-info-modern {
+        background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+        color: #1976d2;
+        border-left: 5px solid #2196f3;
+    }
+
+    .table-modern {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        margin: 0;
+    }
+
+        .table-modern thead {
+            background: linear-gradient(135deg, var(--secondary) 0%, #34495e 100%);
+            color: white;
+        }
+
+            .table-modern thead th {
+                padding: 18px 15px;
+                font-weight: 600;
+                border: none;
+                font-size: 0.95rem;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+        .table-modern tbody tr {
+            transition: all 0.3s ease;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+            .table-modern tbody tr:hover {
+                background: #f8f9fa;
+                transform: scale(1.01);
+                box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            }
+
+            .table-modern tbody tr:last-child {
+                border-bottom: none;
+            }
+
+        .table-modern tbody td {
+            padding: 20px 15px;
+            vertical-align: middle;
+            font-size: 0.95rem;
+        }
+
+    .order-date {
+        color: var(--text-muted);
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .order-date::before {
+            content: '📅';
+            font-size: 1.2rem;
+        }
+
+    .dish-name {
+        font-weight: 600;
+        color: var(--secondary);
+        font-size: 1.05rem;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .dish-name::before {
+            content: '🍽️';
+            font-size: 1.2rem;
+        }
+
+    .price-display {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    .badge-takeaway {
+        background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        box-shadow: 0 2px 8px rgba(108,117,125,0.3);
+    }
+
+        .badge-takeaway::before {
+            content: '📦';
+        }
+
+    .badge-dine-in {
+        background: linear-gradient(135deg, var(--success) 0%, #229954 100%);
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        box-shadow: 0 2px 8px rgba(39,174,96,0.3);
+    }
+
+        .badge-dine-in::before {
+            content: '🍽️';
+        }
+
+    .btn-details {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 10px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+        box-shadow: 0 2px 8px rgba(212,175,55,0.3);
+    }
+
+        .btn-details:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(212,175,55,0.4);
+            color: white;
+        }
+
+    .btn-back {
+        background: transparent;
+        color: var(--secondary);
+        border: 2px solid var(--secondary);
+        padding: 12px 24px;
+        border-radius: 10px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .btn-back:hover {
+            background: var(--secondary);
+            color: white;
+            transform: translateX(-5px);
+        }
+
+    .empty-state {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .empty-state-icon {
+        font-size: 5rem;
+        margin-bottom: 20px;
+        opacity: 0.5;
+    }
+
+    .empty-state-text {
+        font-size: 1.3rem;
+        color: var(--text-muted);
+        margin-bottom: 30px;
+    }
+
+    .stats-card {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .stat-item {
+        text-align: center;
+    }
+
+    .stat-value {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    .stat-label {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        font-weight: 500;
+        margin-top: 5px;
+    }
+</style>
+
+<div class="container-fluid">
+    <div class="row">
+        <aside class="col-12 col-md-3 col-lg-2 p-0">
+            <partial name="_Sidebar" />
+        </aside>
+
+        <main class="col-12 col-md-9 col-lg-10 py-4">
+            <div class="page-header">
+                <h2>🧾 Mes Commandes</h2>
+                <p>Retrouvez l'historique de toutes vos commandes</p>
+            </div>
+
+            @if (Model.Orders == null || Model.Orders.Count == 0)
+            {
+                <div class="orders-container">
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🍽️</div>
+                        <div class="empty-state-text">Vous n'avez pas encore de commandes</div>
+                        <a asp-page="/Index" class="btn-details">
+                            Découvrir notre carte
+                        </a>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <!-- Statistiques -->
+                <div class="stats-card">
+                    <div class="stat-item">
+                        <div class="stat-value">@Model.Orders.Count</div>
+                        <div class="stat-label">Commandes</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">@Model.Orders.Where(o => o.IsTakeaway).Count()</div>
+                        <div class="stat-label">À emporter</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">@Model.Orders.Where(o => !o.IsTakeaway).Count()</div>
+                        <div class="stat-label">Sur place</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">@Model.Orders.Sum(o => o.Price).ToString("0.00")</div>
+                        <div class="stat-label">Total MAD</div>
+                    </div>
+                </div>
+
+                <!-- Table des commandes -->
+                <div class="orders-container">
+                    <div class="table-responsive">
+                        <table class="table table-modern">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Plat</th>
+                                    <th>Prix</th>
+                                    <th>Type</th>
+                                    <th class="text-end">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var o in Model.Orders.OrderByDescending(x => x.Date))
+                                {
+                                    <tr>
+                                        <td>
+                                            <span class="order-date">
+                                                @o.Date.ToString("yyyy-MM-dd HH:mm")
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <span class="dish-name">@o.DishName</span>
+                                        </td>
+                                        <td>
+                                            <span class="price-display">@o.Price.ToString("0.00") MAD</span>
+                                        </td>
+                                        <td>
+                                            @if (o.IsTakeaway)
+                                            {
+                                                <span class="badge-takeaway">À emporter</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge-dine-in">Sur place</span>
+                                            }
+                                        </td>
+                                        <td class="text-end">
+                                            <a class="btn-details"
+                                               asp-page="/OrderDetails"
+                                               asp-route-id="@o.Id">
+                                                Détails →
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            }
+
+            <div class="mt-4">
+                <a asp-page="/Index" class="btn-back">
+                    ⬅ Retour à l'accueil
+                </a>
+            </div>
+
+        </main>
+    </div>
+</div>

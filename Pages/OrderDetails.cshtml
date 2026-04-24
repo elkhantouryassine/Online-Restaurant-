@@ -1,0 +1,66 @@
+﻿@page "{id:int}"
+@model RestautAppFinal.Pages.OrderDetailsModel
+@{
+    ViewData["Title"] = "Détails Commande";
+    var img = Model.Dish == null ? null : Model.ToImageSrc(Model.Dish.Image);
+}
+
+<h2>📄 Détails de la commande</h2>
+
+@if (Model.Order == null)
+{
+    <div class="alert alert-danger">Commande introuvable.</div>
+}
+else
+{
+    <div class="card mb-3">
+        <div class="card-body">
+            <div><b>ID :</b> @Model.Order.Id</div>
+            <div><b>Date :</b> @Model.Order.Date.ToString("yyyy-MM-dd HH:mm")</div>
+            <div><b>Type :</b> @(Model.Order.IsTakeaway ? "À emporter" : "Sur place")</div>
+            <div><b>Prix :</b> @Model.Order.Price.ToString("0.00") MAD</div>
+            <div><b>Plat :</b> @Model.Order.DishName</div>
+        </div>
+    </div>
+
+    @if (Model.Dish != null)
+    {
+        <div class="card">
+            @if (!string.IsNullOrEmpty(img))
+            {
+                <img src="@img" class="card-img-top" style="height:220px; object-fit:cover;" />
+            }
+            <div class="card-body">
+                <h4 class="mb-1">@Model.Dish.Name</h4>
+                @if (Model.Dish.IsPromotion)
+                {
+                    <span class="badge bg-danger">Promo</span>
+                }
+
+                <p class="text-muted mt-2">
+                    @(string.IsNullOrWhiteSpace(Model.Dish.Description) ? "—" : Model.Dish.Description)
+                </p>
+
+                <div class="mt-2">
+                    <b>Prix plat :</b> @Model.Dish.Price.ToString("0.00") MAD
+                </div>
+
+                @if (Model.Dish.Ingredients != null && Model.Dish.Ingredients.Count > 0)
+                {
+                    <hr />
+                    <h6>Ingrédients</h6>
+                    <ul class="mb-0">
+                        @foreach (var ing in Model.Dish.Ingredients)
+                        {
+                            <li>@ing.ProductName : @ing.QuantityUsed</li>
+                        }
+                    </ul>
+                }
+            </div>
+        </div>
+    }
+}
+
+<div class="mt-3">
+    <a asp-page="/MyOrders" class="btn btn-outline-secondary">⬅ Retour à mes commandes</a>
+</div>

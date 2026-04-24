@@ -1,0 +1,583 @@
+﻿@page
+@model RestautAppFinal.Pages.TasksModel
+@using Microsoft.AspNetCore.Mvc.Rendering
+@using System.Text.Json
+@{
+    ViewData["Title"] = "Gestion des Tâches";
+    var userSelectList = new SelectList(Model.Users, "Id", "Username");
+}
+
+<style>
+    :root {
+        --primary-color: #d4af37;
+        --primary-dark: #b8962e;
+        --secondary-color: #2c3e50;
+        --accent-color: #e74c3c;
+        --success-color: #27ae60;
+        --warning-color: #f39c12;
+        --background: #f8f9fa;
+        --card-bg: #ffffff;
+        --text-dark: #2c3e50;
+        --text-light: #7f8c8d;
+        --border-radius: 12px;
+        --shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+        --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    body {
+        background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text-dark);
+    }
+
+    .page-header {
+        background: linear-gradient(135deg, var(--secondary-color) 0%, #34495e 100%);
+        color: white;
+        padding: 2.5rem 0;
+        margin: -20px -20px 30px -20px;
+        box-shadow: var(--shadow-lg);
+        position: relative;
+        overflow: hidden;
+    }
+
+        .page-header::before {
+            content: '🍽️';
+            position: absolute;
+            font-size: 150px;
+            opacity: 0.1;
+            right: 50px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .page-header h2 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            padding: 0 30px;
+        }
+
+        .page-header .subtitle {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-top: 0.5rem;
+            padding: 0 30px;
+        }
+
+    .content-wrapper {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .card {
+        background: var(--card-bg);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        border: none;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+    .card-title {
+        color: var(--secondary-color);
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.75rem;
+        border-bottom: 2px solid var(--primary-color);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+        .card-title::before {
+            content: '📋';
+            font-size: 1.5rem;
+        }
+
+    .alert {
+        border-radius: var(--border-radius);
+        border: none;
+        padding: 1rem 1.5rem;
+        margin-bottom: 1.5rem;
+        box-shadow: var(--shadow);
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: var(--secondary-color);
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+    }
+
+    .form-control, .form-select {
+        border: 2px solid #e0e6ed;
+        border-radius: 8px;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.15);
+            outline: none;
+        }
+
+    .btn {
+        border-radius: 8px;
+        padding: 0.75rem 1.5rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border: none;
+        transition: all 0.3s ease;
+        font-size: 0.9rem;
+    }
+
+    .btn-success {
+        background: linear-gradient(135deg, var(--success-color) 0%, #229954 100%);
+        box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+    }
+
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+        }
+
+    .btn-warning {
+        background: linear-gradient(135deg, var(--warning-color) 0%, #e67e22 100%);
+        box-shadow: 0 4px 15px rgba(243, 156, 18, 0.3);
+        color: white;
+    }
+
+        .btn-warning:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(243, 156, 18, 0.4);
+            color: white;
+        }
+
+    .btn-primary {
+        background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+        box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+    .btn-danger {
+        background: linear-gradient(135deg, var(--accent-color) 0%, #c0392b 100%);
+        box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+    }
+
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+        }
+
+    .table-container {
+        background: var(--card-bg);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        margin-bottom: 2rem;
+    }
+
+    .table {
+        margin-bottom: 0;
+    }
+
+        .table thead {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #34495e 100%);
+            color: white;
+        }
+
+            .table thead th {
+                border: none;
+                padding: 1.25rem 1rem;
+                font-weight: 600;
+                text-transform: uppercase;
+                font-size: 0.85rem;
+                letter-spacing: 0.5px;
+            }
+
+        .table tbody tr {
+            transition: all 0.3s ease;
+            border-bottom: 1px solid #e0e6ed;
+        }
+
+            .table tbody tr:hover {
+                background-color: #f8f9fa;
+                transform: scale(1.01);
+            }
+
+        .table tbody td {
+            padding: 1.25rem 1rem;
+            vertical-align: middle;
+            color: var(--text-dark);
+        }
+
+    .badge {
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+    }
+
+        .badge.bg-success {
+            background: linear-gradient(135deg, var(--success-color) 0%, #229954 100%) !important;
+        }
+
+        .badge.bg-warning {
+            background: linear-gradient(135deg, var(--warning-color) 0%, #e67e22 100%) !important;
+        }
+
+        .badge.bg-secondary {
+            background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%) !important;
+        }
+
+    .modal-content {
+        border-radius: var(--border-radius);
+        border: none;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .modal-header {
+        background: linear-gradient(135deg, var(--secondary-color) 0%, #34495e 100%);
+        color: white;
+        border-top-left-radius: var(--border-radius);
+        border-top-right-radius: var(--border-radius);
+        border-bottom: none;
+        padding: 1.5rem;
+    }
+
+    .modal-title {
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .modal-body {
+        padding: 2rem;
+    }
+
+    .modal-footer {
+        border-top: 1px solid #e0e6ed;
+        padding: 1.5rem;
+    }
+
+    .btn-sm {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+        margin-right: 0.5rem;
+    }
+
+    .action-buttons {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .notify-section {
+        background: linear-gradient(135deg, #fff3cd 0%, #ffe69c 100%);
+        border-radius: var(--border-radius);
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow);
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+        .notify-section::before {
+            content: '⏰';
+            font-size: 2rem;
+        }
+
+        .notify-section .text {
+            flex: 1;
+            color: #856404;
+            font-weight: 500;
+        }
+
+    /* media (max-width: 768px) {
+        .page-header h2
+
+    {
+        font-size: 1.75rem;
+    }
+
+    .card {
+        padding: 1.25rem;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-sm {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    } */
+</style>
+
+<div class="page-header">
+    <div class="content-wrapper">
+        <h2>🍽️ Gestion des Tâches</h2>
+        <div class="subtitle">Organisez et suivez les tâches de votre restaurant</div>
+    </div>
+</div>
+
+<div class="content-wrapper">
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">✓ @TempData["SuccessMessage"]</div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger">✗ @TempData["ErrorMessage"]</div>
+    }
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">@Html.ValidationSummary()</div>
+    }
+
+    <div class="card">
+        <h3 class="card-title">Nouvelle Tâche</h3>
+        <form method="post" asp-page-handler="Create">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="NewTask.StartDate" class="form-label">📅 Date de début</label>
+                        <input asp-for="NewTask.StartDate" class="form-control" type="datetime-local" />
+                        <span asp-validation-for="NewTask.StartDate" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="NewTask.EndDate" class="form-label">📅 Date de fin</label>
+                        <input asp-for="NewTask.EndDate" class="form-control" type="datetime-local" />
+                        <span asp-validation-for="NewTask.EndDate" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="NewTask.Description" class="form-label">📝 Description</label>
+                <textarea asp-for="NewTask.Description" class="form-control" rows="3" placeholder="Décrivez la tâche en détail..."></textarea>
+                <span asp-validation-for="NewTask.Description" class="text-danger"></span>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="NewTask.UserId" class="form-label">👤 Utilisateur</label>
+                        <select asp-for="NewTask.UserId" asp-items="userSelectList" class="form-control">
+                            <option value="">-- Sélectionner un utilisateur --</option>
+                        </select>
+                        <span asp-validation-for="NewTask.UserId" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="NewTask.State" class="form-label">📊 État</label>
+                        <select asp-for="NewTask.State" class="form-control" disabled>
+                            <option value="todo" selected>À faire</option>
+                        </select>
+                        <small class="text-muted">L'état est automatiquement défini à "À faire"</small>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                ✓ Ajouter la Tâche
+            </button>
+        </form>
+    </div>
+
+    <div class="notify-section">
+        <div class="text">
+            <strong>Notification automatique</strong><br>
+            Envoyez des rappels pour les tâches en retard
+        </div>
+        <form method="post" asp-page-handler="NotifyOverdue">
+            <button type="submit" class="btn btn-warning">
+                🔔 Notifier les retards
+            </button>
+        </form>
+    </div>
+
+    <div class="table-container">
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th>📅 Début</th>
+                    <th>📅 Fin</th>
+                    <th>📝 Description</th>
+                    <th>👤 Utilisateur</th>
+                    <th>📊 État</th>
+                    <th>⚙️ Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var task in Model.Tasks)
+                {
+                    var jsObj = new
+                    {
+                        start = task.StartDate.ToString("yyyy-MM-ddTHH:mm"),
+                        end = task.EndDate?.ToString("yyyy-MM-ddTHH:mm"),
+                        desc = task.Description ?? "",
+                        userId = task.UserId,
+                        state = task.State ?? "todo"
+                    };
+
+                    <tr>
+                        <td>@task.StartDate.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>@(task.EndDate?.ToString("dd/MM/yyyy HH:mm") ?? "N/A")</td>
+                        <td>@task.Description</td>
+                        <td>
+                            <strong>@task.UserName</strong><br>
+                            <small class="text-muted">ID: @task.UserId</small>
+                        </td>
+                        <td>
+                            <span class="badge @(task.State == "done" ? "bg-success" : task.State == "inprogress" ? "bg-warning" : "bg-secondary")">
+                                @(task.State == "todo" ? "À faire" : task.State == "inprogress" ? "En cours" : "Terminé")
+                            </span>
+                        </td>
+                        <td>
+                            <div class="action-buttons">
+                                <button type="button" class="btn btn-sm btn-primary"
+                                        data-bs-toggle="modal" data-bs-target="#editModal"
+                                        onclick='fillEditForm(@Html.Raw(JsonSerializer.Serialize(jsObj)))'>
+                                    ✏️ Éditer
+                                </button>
+
+                                <form method="post" asp-page-handler="Delete" style="display:inline;"
+                                      onsubmit="return confirm('Êtes-vous sûr de vouloir supprimer cette tâche ?');">
+                                    <input type="hidden" name="startDate" value="@task.StartDate.ToString("yyyy-MM-ddTHH:mm")" />
+                                    <input type="hidden" name="userId" value="@task.UserId" />
+                                    <button type="submit" class="btn btn-sm btn-danger">🗑️ Supprimer</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="editModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="editModalLabel">✏️ Éditer la Tâche</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <form method="post" asp-page-handler="Update" id="editForm">
+                <div class="modal-body">
+                    <input type="hidden" asp-for="CurrentStartDate" id="Edit_CurrentStartDate" />
+                    <input type="hidden" asp-for="CurrentUserId" id="Edit_CurrentUserId" />
+                    <input type="hidden" asp-for="NewTask.UserId" id="Edit_NewTask_UserId" />
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="NewTask.StartDate" class="form-label">📅 Date de début</label>
+                                <input asp-for="NewTask.StartDate" id="Edit_NewTask_StartDate"
+                                       class="form-control" type="datetime-local" readonly />
+                                <span asp-validation-for="NewTask.StartDate" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="NewTask.EndDate" class="form-label">📅 Date de fin</label>
+                                <input asp-for="NewTask.EndDate" id="Edit_NewTask_EndDate"
+                                       class="form-control" type="datetime-local" />
+                                <span asp-validation-for="NewTask.EndDate" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="NewTask.Description" class="form-label">📝 Description</label>
+                        <textarea asp-for="NewTask.Description" id="Edit_NewTask_Description"
+                                  class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="NewTask.Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label">👤 Utilisateur</label>
+                                <select class="form-control" id="Edit_UserSelect" asp-items="userSelectList" disabled>
+                                    <option value="">-- Sélectionner un utilisateur --</option>
+                                </select>
+                                <small class="text-muted">L'utilisateur n'est pas modifiable (clé primaire)</small>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="NewTask.State" class="form-label">📊 État</label>
+                                <select asp-for="NewTask.State" id="Edit_NewTask_State" class="form-control">
+                                    <option value="todo">À faire</option>
+                                    <option value="inprogress">En cours</option>
+                                    <option value="done">Terminé</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="submit" class="btn btn-primary">💾 Enregistrer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function fillEditForm(data) {
+            document.getElementById('Edit_CurrentStartDate').value = data.start;
+            document.getElementById('Edit_CurrentUserId').value = data.userId;
+            document.getElementById('Edit_NewTask_StartDate').value = data.start;
+            document.getElementById('Edit_NewTask_EndDate').value = data.end ?? '';
+            document.getElementById('Edit_NewTask_Description').value = data.desc ?? '';
+            document.getElementById('Edit_NewTask_State').value = data.state ?? 'todo';
+            document.getElementById('Edit_UserSelect').value = String(data.userId);
+            document.getElementById('Edit_NewTask_UserId').value = data.userId;
+        }
+    </script>
+}

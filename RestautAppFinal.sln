@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestautAppFinal", "RestautAppFinal.csproj", "{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68FF66E5-C12D-4D2C-AE15-5B1BACF0AD49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48E508D2-4B86-4C34-842E-9FED5C901292}
+	EndGlobalSection
+EndGlobal

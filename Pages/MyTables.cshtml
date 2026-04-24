@@ -1,0 +1,44 @@
+﻿@page
+@model RestautAppFinal.Pages.MyTablesModel
+@{
+    ViewData["Title"] = "Mes Tables";
+}
+
+<h2>Mes tables réservées</h2>
+
+@if (Model.MyTables.Count == 0)
+{
+    <div class="alert alert-info">Vous n'avez aucune table réservée.</div>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Table</th>
+                <th>Statut</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var t in Model.MyTables)
+            {
+                <tr>
+                    <td>Table N° @t.TableNum</td>
+                    <td>
+                        @(t.IsAvailable ? "Disponible" : "Occupée")
+                    </td>
+                    <td class="text-end">
+                        <a class="btn btn-sm btn-primary"
+                           asp-page="/ClientTables"
+                           asp-route-tableNum="@t.TableNum">
+                            Détails
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<a asp-page="/Index" class="btn btn-secondary">Retour Accueil</a>

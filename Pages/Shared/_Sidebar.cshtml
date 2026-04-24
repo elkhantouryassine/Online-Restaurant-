@@ -1,0 +1,91 @@
+﻿@using System.Security.Claims
+
+@{
+    var isAuth = User?.Identity?.IsAuthenticated == true;
+
+    var isAdmin = isAuth && User.IsInRole("Admin");
+
+    var isManager = isAuth && User.IsInRole("Manager");
+
+    var roleClaim = User?.FindFirst(ClaimTypes.Role)?.Value ?? User?.FindFirst("role")?.Value;
+    var isClient = isAuth && !isManager && !isAdmin && (string.Equals(roleClaim, "Client", StringComparison.OrdinalIgnoreCase)
+                                         || string.Equals(roleClaim, "client", StringComparison.OrdinalIgnoreCase));
+}
+
+<div class="sidebar bg-dark text-white p-3" style="min-height:100vh;">
+    <div class="mb-4">
+        <div class="fw-bold">RestautApp</div>
+        <div class="text-muted small">
+            @(isAuth ? $"Connecté : {User.Identity?.Name ?? "User"}" : "Invité")
+        </div>
+    </div>
+
+    <ul class="nav nav-pills flex-column gap-2">
+        <li class="nav-item">
+            <a class="nav-link text-white" asp-page="/Index">🏠 Accueil</a>
+        </li>
+
+        @if (!isAuth)
+        {
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Login">🔐 Login</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Register">📝 Register</a>
+            </li>
+        }
+        else if (isAdmin)
+        {
+            <li class="nav-item mt-2 text-uppercase small text-muted">Gestion</li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Users">👥 Utilisateurs</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/AdminTablesController"> Tables</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Roles"> Roles</a>
+            </li>
+        }
+        else if (isClient)
+        {
+            <li class="nav-item mt-2 text-uppercase small text-muted">Espace Client</li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/MyOrders">🧾 Voir commandes</a>
+            </li>
+        
+          
+        }
+        else if(isManager)
+        {
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Dishes"> Plats</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Stocks"> Stock</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" asp-page="/Tasks"> Taches</a>
+            </li>
+            
+        }
+        else
+        {
+            <li class="nav-item mt-2 text-uppercase small text-muted">Compte</li>
+            <li class="nav-item">
+                <span class="text-warning small">
+                    Rôle non reconnu : @(roleClaim ?? "—")
+                </span>
+            </li>
+        }
+         
+        <form method="post" asp-page="/Logout" asp-route-returnUrl="@Url.Page("/Login")">
+            <button type="submit" class="btn btn-danger w-100">Logout</button>
+        </form>
+
+
+
+
+    </ul>
+</div>
+

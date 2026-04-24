@@ -1,0 +1,116 @@
+﻿@using RestautAppFinal.Pages.Shared
+@model TablesClientModalVm
+
+<div class="modal fade" id="tablesClientModal" tabindex="-1" aria-labelledby="tablesClientModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="tablesClientModalLabel">🪑 Tables</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <ul class="nav nav-tabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-available" type="button" role="tab">
+                            Disponibles (@Model.AvailableTables.Count)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-mine" type="button" role="tab">
+                            Mes tables (@Model.MyTables.Count)
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content pt-3">
+
+                    <!-- TAB DISPONIBLES -->
+                    <div class="tab-pane fade show active" id="tab-available" role="tabpanel">
+                        @if (Model.AvailableTables.Count == 0)
+                        {
+                            <div class="alert alert-warning mb-0">Aucune table disponible.</div>
+                        }
+                        else
+                        {
+                            <div class="row g-2">
+                                @foreach (var t in Model.AvailableTables.OrderBy(x => x.TableNum))
+                                {
+                                    <div class="col-6 col-md-4 col-lg-3">
+                                        <div class="border rounded-3 p-2 d-flex flex-column gap-2">
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <b>Table @t.TableNum</b>
+                                                <span class="badge bg-success">Libre</span>
+                                            </div>
+
+                                            @if (!Model.IsAuthenticated)
+                                            {
+                                                <div class="text-muted small">Connectez-vous pour réserver.</div>
+                                            }
+                                            else
+                                            {
+                                                <form method="post" asp-page="/TablesClientActions" asp-page-handler="Reserve" class="m-0">
+                                                    <input type="hidden" name="tableNum" value="@t.TableNum" />
+                                                    <input type="hidden" name="returnUrl" value="@(Context.Request.Path + Context.Request.QueryString)" />
+                                                    <button type="submit" class="btn btn-sm btn-success w-100">Réserver</button>
+                                                </form>
+                                            }
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        }
+                    </div>
+
+                    <!-- TAB MES TABLES -->
+                    <div class="tab-pane fade" id="tab-mine" role="tabpanel">
+                        @if (!Model.IsAuthenticated)
+                        {
+                            <div class="alert alert-info mb-0">Veuillez vous connecter pour voir vos tables.</div>
+                        }
+                        else if (Model.MyTables.Count == 0)
+                        {
+                            <div class="alert alert-info mb-0">Vous n’avez aucune table réservée.</div>
+                        }
+                        else
+                        {
+                            <table class="table table-sm align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>Table</th>
+                                        <th>Statut</th>
+                                        <th class="text-end">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var t in Model.MyTables.OrderBy(x => x.TableNum))
+                                    {
+                                        <tr>
+                                            <td><b>Table @t.TableNum</b></td>
+                                            <td><span class="badge bg-secondary">Occupée</span></td>
+                                            <td class="text-end">
+                                                <form method="post" asp-page="/TablesClientActions" asp-page-handler="Release" class="m-0 d-inline">
+                                                    <input type="hidden" name="tableNum" value="@t.TableNum" />
+                                                    <input type="hidden" name="returnUrl" value="@(Context.Request.Path + Context.Request.QueryString)" />
+                                                    <button type="submit" class="btn btn-sm btn-warning">Libérer</button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        }
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+            </div>
+        </div>
+    </div>
+</div>

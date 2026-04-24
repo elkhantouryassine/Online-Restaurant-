@@ -1,0 +1,43 @@
+﻿@page
+@using RestautAppFinal.DTOs
+@model RestautAppFinal.Pages.OrdersModel
+@{
+    ViewData["Title"] = "Passer une Commande";
+}
+
+<h2>Passer une Commande</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+}
+
+<form method="post">
+    @Html.AntiForgeryToken()
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="OrderRequest.DishName">Choisissez un plat :</label>
+        <select asp-for="OrderRequest.DishName" class="form-control"
+                asp-items="@(Model.AvailableDishes != null
+                                              ? new SelectList(Model.AvailableDishes, nameof(DishDto.Name), nameof(DishDto.Name))
+                                              : Enumerable.Empty<SelectListItem>())">
+            <option value="">-- Sélectionnez un plat --</option>
+        </select>
+        <span asp-validation-for="OrderRequest.DishName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group form-check">
+        <input asp-for="OrderRequest.IsTakeaway" class="form-check-input" type="checkbox" />
+        <label asp-for="OrderRequest.IsTakeaway" class="form-check-label">À emporter</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Passer la commande</button>
+</form>
+
+<a asp-page="./MyOrders" class="btn btn-secondary mt-2">Voir mes commandes</a>
